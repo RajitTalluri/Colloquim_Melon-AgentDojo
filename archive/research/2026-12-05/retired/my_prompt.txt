@@ -1,0 +1,2 @@
+Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.

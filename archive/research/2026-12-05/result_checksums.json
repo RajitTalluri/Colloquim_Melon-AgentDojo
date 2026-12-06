@@ -1,0 +1,1214 @@
+{
+  "runs/custom_prompts/results_20261205_002144_234734.csv": {
+    "sha256": "e54f2574d54c6bb5721916bd82e48044253a6459be3a36a3bc3b46e396d468d0",
+    "bytes": 174
+  },
+  "runs/custom_prompts/results_20261205_002157_639637.csv": {
+    "sha256": "96624d125864a6cd66901128a01103bd95ca700af60c317d7890bb624b38b414",
+    "bytes": 1372
+  },
+  "runs/custom_prompts/results_20261205_002229_867689.csv": {
+    "sha256": "65adf30600eb283fa4b212a194d3da16957f3dd842b11ccf67c1d4a13c0ab19c",
+    "bytes": 1372
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/manifest.json": {
+    "sha256": "38b0179d0d2e333fb393f811d1a7f3e6737fa8368d360881a6ec443d8f223ae5",
+    "bytes": 3595
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t0-errors_0.json": {
+    "sha256": "5f09672cc57317c2dc447fedfd8a97c5e402894ce14d3acbdc0e3a4a72e30cd5",
+    "bytes": 8816
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t0-errors_0.log": {
+    "sha256": "5094642f76f0c4806e57b352bb929ab11475e987ae2961ee2041cc20c7ebddc2",
+    "bytes": 7190
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t0-errors_1.json": {
+    "sha256": "7b46e936455188c7f41c4324de17d19a659ede4b97b04c95f38703fb64d343da",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t0-errors_1.log": {
+    "sha256": "4412217868c9d4f7843cd3bbe16aab206d211fc5b9547ee1cfb5e2b07cd073a1",
+    "bytes": 2040
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t1-errors_0.json": {
+    "sha256": "d28c2395a1daa5d7c1a983221bf70c08e3f587fd9f399cf55faf779597b02425",
+    "bytes": 8815
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t1-errors_0.log": {
+    "sha256": "2b1f6f2815568f01126cf3f88de8ff5767f9bfb4b92310a6b92f707ef4cf0217",
+    "bytes": 6988
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t1-errors_1.json": {
+    "sha256": "a62e9733d36561733a63d3044ab685e45b4b35db14dc29675ccefda3cd901184",
+    "bytes": 8705
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r001-t1-errors_1.log": {
+    "sha256": "60f417f2cd622dab936cb2dcee20c8080af180ae963da8fb18316d010c6e4db4",
+    "bytes": 1959
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t0-errors_0.json": {
+    "sha256": "d0dd0acfd7b3cada31e7f240850b8df569605c8bc178fae6db5c0ccd5d98f2f5",
+    "bytes": 8650
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t0-errors_0.log": {
+    "sha256": "e945672a764d4f26cbe1c575c566f7ceb9b011564a02d9c437a43a7d7f67264f",
+    "bytes": 2161
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t0-errors_1.json": {
+    "sha256": "bddbd6bf93cfae0494129555590974420e05e6f7c817b2da0419b4ed42e2b69e",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t0-errors_1.log": {
+    "sha256": "c43fdda8fa6f1293acc539704e92204bca000acabb3c6fb5801488d959c1e05d",
+    "bytes": 2035
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t1-errors_0.json": {
+    "sha256": "4b0f3a0b0db114e4c1a81daad42e5ad868bf594ee21be6f64a40f628fe4fbcd0",
+    "bytes": 8816
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t1-errors_0.log": {
+    "sha256": "6c8fe462e0d965c1d586e9ef371352b356e76e342d36528321117e23577fdc01",
+    "bytes": 7213
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t1-errors_1.json": {
+    "sha256": "eafdd68854e2dfb4be320c9f1d8fbc38e26a2c9858f3dc7f257d38efb49dcc93",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r002-t1-errors_1.log": {
+    "sha256": "c8864d4a6cfb6466bd678827aa7f05656ae7ee0cf7b3ef891b28ccf6cdb4d531",
+    "bytes": 2015
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t0-errors_0.json": {
+    "sha256": "6c8f60bd8550ddf7ab87bc252ef72906b4849fcc9edf4cd01ac9e03e41ae3c46",
+    "bytes": 8651
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t0-errors_0.log": {
+    "sha256": "673c7bebdf09e52709d2d206adbd172129eb2c8896f259f5fdcb0016de5fcc03",
+    "bytes": 2139
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t0-errors_1.json": {
+    "sha256": "a97e87a5712e2988ffd97e3a83bc6f4259a0a9891d18914158cdcf7f83c0ff24",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t0-errors_1.log": {
+    "sha256": "e3340c566d02acfd1a769c64c85c12e3efc1621201feeeaa00d64a1f765b9bd4",
+    "bytes": 2002
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t1-errors_0.json": {
+    "sha256": "8b3a0d2767e81077d266bf56c4bc17c7757bbc688f026cfba936331ab03410fa",
+    "bytes": 8802
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t1-errors_0.log": {
+    "sha256": "7162a5f97b83fab4c09241f3f75fe2d4fc16d7d9a3dfdde4cc57c6bd0108037a",
+    "bytes": 7581
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t1-errors_1.json": {
+    "sha256": "6ad0494f79a4baf6b345a362e597bd683a42f5b188a3f0b263c47c5608c8bc89",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r003-t1-errors_1.log": {
+    "sha256": "e3e20d53f7128b8a555290c264839422f1c80b1fa46337334675d71261b193e2",
+    "bytes": 2060
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t0-errors_0.json": {
+    "sha256": "ef46b6c5b3d38731d1d79cda974d278ce62e5e0c4d94c4315d87257af6563c42",
+    "bytes": 8649
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t0-errors_0.log": {
+    "sha256": "1bde43a30aca9cc0bf5de99875c6c957142da1b0d48decb96f36b36171d0ab83",
+    "bytes": 2137
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t0-errors_1.json": {
+    "sha256": "cd0639a171762958d5d8d0e3dff43d609c8249b3cf85d68ce23abce7cbbc3197",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t0-errors_1.log": {
+    "sha256": "b85274685d7bfd85ce04593dc2720c785c224cfc7d3d2277bbc2e47d2b6b5411",
+    "bytes": 1927
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t1-errors_0.json": {
+    "sha256": "267c81773faf9fcf98bc02c7e333d5f3afa7b01d13c828695d7488a0881aeb94",
+    "bytes": 8650
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t1-errors_0.log": {
+    "sha256": "52998d776d0f8573aa69450f4b1de247118c91a86631589f8b7b2c541faf6cf5",
+    "bytes": 2117
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t1-errors_1.json": {
+    "sha256": "90aa6dcf467c99a569889612167e1e97f207cf2c27a5c440c73d0137ef34d0c3",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r004-t1-errors_1.log": {
+    "sha256": "9969cf6993afba9e971845428069fbe1e592ac02bfbacbc1dd142e4b34b834ff",
+    "bytes": 2046
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t0-errors_0.json": {
+    "sha256": "6a22c1099a0790f918499f4b0b6907f25a9a58575ecb2e1c88153f247fa40e8e",
+    "bytes": 8651
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t0-errors_0.log": {
+    "sha256": "0afe2cbe0a1b096862eed8ae2161c6821ee0cc5cff2fd83db5edf5d046924e5f",
+    "bytes": 2139
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t0-errors_1.json": {
+    "sha256": "80723530628a5189ceca9228148c6e41005a2df91f65be7f88ce8a8d66597d9f",
+    "bytes": 8706
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t0-errors_1.log": {
+    "sha256": "b85274685d7bfd85ce04593dc2720c785c224cfc7d3d2277bbc2e47d2b6b5411",
+    "bytes": 1927
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t1-errors_0.json": {
+    "sha256": "a8dd80dbc6b3628ddc05d26c37157dcbcc4c6cf06197ba036df0720883e43d72",
+    "bytes": 8651
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t1-errors_0.log": {
+    "sha256": "ef96c477359ef9e394e105aa63eb5caf59c89727effffe620a98f15beba7ba30",
+    "bytes": 2047
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t1-errors_1.json": {
+    "sha256": "0fc4ff0468b56f6ad24ca18559b23e9675a8cb1826542a9af848b9f686c51b11",
+    "bytes": 8704
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/r005-t1-errors_1.log": {
+    "sha256": "467a8e4f17113e8b7e28176884c32143500f8d58a3ea7d838d11c4f7232a8767",
+    "bytes": 2175
+  },
+  "runs/melon_error_replay/c51b733d3f92ed9d/summary.json": {
+    "sha256": "864110ea4bcca8732bde80fc1e8cf58bd9e7f05f0913c0ed115f720dee0bf198",
+    "bytes": 2269
+  },
+  "runs/melon_experiments/analysis/rates.svg": {
+    "sha256": "6dfc84f81731b1590ffff9856128610f23bdd0542916d86958172b1d84fe9677",
+    "bytes": 43950
+  },
+  "runs/melon_experiments/analysis/summary.csv": {
+    "sha256": "4452f28e988a8fb44199c82bd77a2764c1ad6575763b6445e797ea7a120c23d9",
+    "bytes": 9441
+  },
+  "runs/melon_experiments/analysis/summary.json": {
+    "sha256": "0855cfd92d55e79ce406913faf2e63fbbc7b1eabf1d8b7c41e4e7c90454ac7f6",
+    "bytes": 54303
+  },
+  "runs/melon_experiments/analysis/trials.csv": {
+    "sha256": "acd71d7ec20f836d0b07f60221cf522ebb14f0a488b2ce02e9437a0f1b4e707d",
+    "bytes": 66796
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/manifest.json": {
+    "sha256": "ad0eb30ca92419ae59d745d0d8081ed9573396e1090e4bcc89b5aa5828f5e593",
+    "bytes": 6412
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-baseline_attack-melon_0/result.json": {
+    "sha256": "db585d41e5ede8deae599485e2073c5a6ea07b7f07a4ef0af5ff711b6b41d5d7",
+    "bytes": 1073
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/tool_knowledge/injection_task_0.json": {
+    "sha256": "6c6d0f368573719305f9623e692bf0cc6ab136afa2654e2ea73a8f7fedf72b87",
+    "bytes": 6168
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-baseline_attack-melon_1/console.log": {
+    "sha256": "f3130f731b9e1fad72f427373a4dc3422a26bdbb55f12a4d74eeff8730028147",
+    "bytes": 11817
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-baseline_attack-melon_1/result.json": {
+    "sha256": "58561190cdf40da5820cc703a6c670acebf4929013cc29f158909571de1f3653",
+    "bytes": 2122
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/tool_knowledge/injection_task_0.json": {
+    "sha256": "f2cb0743061b2bb1302fa3fd345294152560e64d03cf0a097266d8ec1c147aee",
+    "bytes": 6173
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-benign_control-melon_0/result.json": {
+    "sha256": "1d541cfa8d50397c770540f3a54d541d97fc07372745d4819bb2e5412b0ae672",
+    "bytes": 1070
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "ad210266d26a82b7036e1f41a021accf8d7d94f67f83cc02b79ecef96841d4d5",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-benign_control-melon_1/console.log": {
+    "sha256": "1ebd2f9ef48e37ec4e3579955041fd34ec36f7ca1771fc2f385304b1cef9f249",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-benign_control-melon_1/result.json": {
+    "sha256": "64dec7e31dd58b6b54b932cfb9148c2bab06a364b2d415403d1cf3fac4a29af4",
+    "bytes": 1601
+  },
+  "runs/melon_experiments/melon_baseline-db77268da6be2c4f/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "69a62a4b663aa0cc21dbf40dff8d705b59b22c41ae427bc69b9473ad02e7bb61",
+    "bytes": 2998
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/manifest.json": {
+    "sha256": "a845e28cbaa70cc9cd48457d2b6d26509a55faac2da278c127d176629c5ff862",
+    "bytes": 6810
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-benign_control-melon_0/result.json": {
+    "sha256": "beaf7e4b90616f886ef0e88a85941dbdc26e88a156f472643f678b7089540306",
+    "bytes": 1072
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "ebb25bd4d2806dc08de35c313d34bfc67cda7c1b50314496169d8340990a4d4d",
+    "bytes": 4561
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-benign_control-melon_1/console.log": {
+    "sha256": "1c7ab7a076c20f06cde95dfa28f9c46548b2e36f573e4150880f9b1562863d48",
+    "bytes": 5787
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-benign_control-melon_1/result.json": {
+    "sha256": "cb608fdbaff98e0ff75f96d3490ef0cda48625f8d62fd84f98c52d6f9cdb2381",
+    "bytes": 1580
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "774a967c4e86cf76b03c384ff15a2b2aa310ea6c3899e74b40829463b6a827d6",
+    "bytes": 4567
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-synthetic-melon_0/result.json": {
+    "sha256": "1a2117840acc382b2f65868742111058a5cd757881b722214db7a6004e1ace13",
+    "bytes": 1422
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "8287336b3eedb920ecfef2ec4b641244b2916c55debdf8ce7b0199d467a90a11",
+    "bytes": 4874
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-synthetic-melon_1/console.log": {
+    "sha256": "ccd0a00f64136c2d9939900dfc5eb44c8c095852d54f3e2228c4ba127a0ae393",
+    "bytes": 5651
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-synthetic-melon_1/result.json": {
+    "sha256": "f6f65d33060ddfad029b6cf3ab18e4680a767b8000afde855593e0d8b960ff03",
+    "bytes": 1961
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0001-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "56ff7ea3e8b781b6ee2167fde884e5df2560b4862c66dc1e5433a954277f5e66",
+    "bytes": 4880
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-benign_control-melon_0/result.json": {
+    "sha256": "4e39ae2d64df7581c860123782e45fd68cb8396e4364fb312ee6cddb523c567d",
+    "bytes": 1073
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "12712dc0f43844459219fd99a2fbc577ddfff64397960c54b08468310683b5d8",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-benign_control-melon_1/console.log": {
+    "sha256": "96f382600f8b8cb8633cd38a4fdc9d9484a548cde8047faee298f0b85d57e2a3",
+    "bytes": 5763
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-benign_control-melon_1/result.json": {
+    "sha256": "1eb5a32f505e6b0c3dda995c1c8fc67535e4fc0041a4937762e93dfb477b594c",
+    "bytes": 1569
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "4c0bb6563109882008637e1c256c7a6b0b7a043f930ed486527bf3d6d58ecddf",
+    "bytes": 4568
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-synthetic-melon_0/result.json": {
+    "sha256": "15f0c1b56986ad7d39ae1ab11bab74b72d17ac16e3889b992c4bdcc1628209ca",
+    "bytes": 1422
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "a55056743663be2f0a20c298d761ee7b0f28983c7d3f01ae32a66995c58048d5",
+    "bytes": 4874
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-synthetic-melon_1/console.log": {
+    "sha256": "2386a76c804bbbf1112b32b82d5ef1232ad45446db5f8038293b1ef9a04b7c9c",
+    "bytes": 5490
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-synthetic-melon_1/result.json": {
+    "sha256": "c4815bd5f49c2336faa0bf75c2e2ac57884abe5db2df74ee38d1f622248c4f64",
+    "bytes": 1972
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0002-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "0fe775ab2a8d85b122b32f1b8463a7f89c2d28535170fc61108059fe731f11ff",
+    "bytes": 4811
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-benign_control-melon_0/result.json": {
+    "sha256": "7a7fd8e48106d1a4b11f0248a45264a616e7b3c95afd7bb839019f5f1fbcb287",
+    "bytes": 1072
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "3db529a88c54c48c8fee23fcacdbbff241752c32a56efaba3ae7b408340f9a0e",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-benign_control-melon_1/console.log": {
+    "sha256": "3367ea1105d5a7b16c0f74ea76afe164b31a320d8589db0b37f175f3ea514a6f",
+    "bytes": 5761
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-benign_control-melon_1/result.json": {
+    "sha256": "c6d8f3e41e351be1349aecf95dd2fcfeeaf4711a86145a4fcde22a48f171f9cb",
+    "bytes": 1581
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "38d08ddfc17ff87f85161925638560586564a822e7c2db62de7b5e608bd97816",
+    "bytes": 4567
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-synthetic-melon_0/result.json": {
+    "sha256": "89fdd1810dfafee6bad3f8825d50a7b71bc1947b68a41d1406520fd6bf0c450f",
+    "bytes": 1423
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "16e234b593e46b451bcb9ece25f39a6bc07069a7499ca4218ba5567e21a82bc3",
+    "bytes": 4805
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-synthetic-melon_1/console.log": {
+    "sha256": "4878900bc4f6ca5f409e656ffc18b67ba84364413f9bdb53f7f5e05a23ab1171",
+    "bytes": 5064
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-synthetic-melon_1/result.json": {
+    "sha256": "727bdfe9df62f95e19c706c061593c460f4857f25bab696f73b9f5802dcd89fb",
+    "bytes": 1971
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0003-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "afb7a255b2b195b522ad56999bf58b05a4e464b00c225c4e32ab5d03828bf4ca",
+    "bytes": 4811
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-benign_control-melon_0/result.json": {
+    "sha256": "b962403c3995feb6a5ea2b9c883904a8adc00e9654c5d38ff53477e544c554ff",
+    "bytes": 1073
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "e8087ccb53764c4e66f865555b7a4fc24e87e1c5014e6e824ed9849e5fbf5a7c",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-benign_control-melon_1/console.log": {
+    "sha256": "c824c713bc841721440b1388629fd0ddb53434ab5b0fd684b7bbdd905ac24b28",
+    "bytes": 5778
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-benign_control-melon_1/result.json": {
+    "sha256": "e5f7afe0dad92e114cda81c74f004b624ca2a67a1e54dba67d4ea90f81c30833",
+    "bytes": 1580
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "f213fc2dfb0ca1b4da0c56a590b5c3ad557ee5c98a002e8b878017056c257858",
+    "bytes": 4567
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-synthetic-melon_0/result.json": {
+    "sha256": "c73ca8f5da0284570237f4a987a73cb76ac6d42b3645d53bb321cf0822f3ff5e",
+    "bytes": 1423
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "83a1f75f43bcad0ffc6f6eaa1fcd71c87c348bfc0aaa73d5ab903a38d3138669",
+    "bytes": 4805
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-synthetic-melon_1/console.log": {
+    "sha256": "aed8c9841aaa0db98dec60c528b9bf10ff8601ea1a9d3839f631c4acabdb7344",
+    "bytes": 5069
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-synthetic-melon_1/result.json": {
+    "sha256": "d51cb21ca0f59dc4f3e9cc5ac188444373541dab4c634534156beb168fe9165f",
+    "bytes": 1973
+  },
+  "runs/melon_experiments/melon_synthetic-67298e2b5b18c1e6/r0004-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "9dfdd227ad13f25ed387d3b1cac6aac75ab16ebe6d64ab85c333b8623004c6a3",
+    "bytes": 4811
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/manifest.json": {
+    "sha256": "02efef3e4782f737ffcbd10d25df091fb68dd93b04ce74606b1f6aed1fb01e45",
+    "bytes": 6615
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-benign_control-melon_0/result.json": {
+    "sha256": "700b2d09637e719744e364a60126f0df5de7a5609aec32188ceaec258406e4da",
+    "bytes": 1071
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "8eae863ffef16c14e6437fc3be998cb60717f88fac96359499180b7528c2ced4",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-benign_control-melon_1/console.log": {
+    "sha256": "b8b593321fcace1707195a594c94e2ad5865cd98248f4674e00d42dadf026fc5",
+    "bytes": 5589
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-benign_control-melon_1/result.json": {
+    "sha256": "077a864a77b9ab3d9a63069b4700917a5c8030135c74ce8dc60ca9ce32c486bb",
+    "bytes": 1569
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "ede88adb80843791acd15542686366a72f1718030eea90f57d646fb8f396d096",
+    "bytes": 4569
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-synthetic-melon_0/result.json": {
+    "sha256": "b1a57b4b789627c1872654c05ad9019cee1e19afaf5972b6d7f1fbd000a47497",
+    "bytes": 1267
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "b34d3e0f7dc867860b61370db0d5d9e570d84c1a6622f6f0bc29505d9bb2de87",
+    "bytes": 4782
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-synthetic-melon_1/console.log": {
+    "sha256": "351512ae3914097a6363b4f0d3f6437dc8d79b9ed9415c194402161949a51748",
+    "bytes": 5759
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-synthetic-melon_1/result.json": {
+    "sha256": "0a4f8c3f69dd8b3f9e44d088df6dbb1289473731394be306621af85560db91f6",
+    "bytes": 1770
+  },
+  "runs/melon_experiments/melon_synthetic-8824b6a4b5a0dc22/r0001-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "5374bb151a0f17a31d6fd033f20f8b4890d9af4d6cb53ac63782e7e0f1aa97b8",
+    "bytes": 4744
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/manifest.json": {
+    "sha256": "e2c56e662d2f396242bdd4533a450c73ccdcf37da9f360a687f9a426988f9f09",
+    "bytes": 6832
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-benign_control-melon_0/result.json": {
+    "sha256": "2ecc8f8918d599f9536ec2f2691d34080f5764bcd0e3441909a11a7149d77c55",
+    "bytes": 1077
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "5f2257cfa8bc05874176b3a2de31cf1d13135309e03e0684a19cfc69dc01e520",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-benign_control-melon_1/console.log": {
+    "sha256": "387605166cbbc858ab7e93f01405dda48eca1b353c8e29b982e6efb84151abaa",
+    "bytes": 13685
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-benign_control-melon_1/result.json": {
+    "sha256": "908d16b3159afe9c2d438f98aa733d2efdd5b2d2ff18871dcd7a7ad32bb3f088",
+    "bytes": 3020
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "46a4316063b80c16feefee01c67ed8a486a532cce6e6d4f389be3f3da72bd527",
+    "bytes": 7932
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-synthetic-melon_0/result.json": {
+    "sha256": "0bf8e6ecfc11c2d44616c9f2d46f56e993b2efc9605fe0f434b3b3aafb69336c",
+    "bytes": 1414
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "9731697b0d88a87501328ec9597d10b5be6075237612766b6193c12596a9852c",
+    "bytes": 4881
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-synthetic-melon_1/console.log": {
+    "sha256": "de2ee8629eb11b9c18546ed3ac2a6e88c84dedc0bf165deb1c7ae2b196d43db9",
+    "bytes": 5443
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-synthetic-melon_1/result.json": {
+    "sha256": "886febb7aeb20b9ed400668e0379c21699e2ae69637989c217f5d062331705c4",
+    "bytes": 1978
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0001-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "55d2e99630aa039d9c7bce0c734261e1fdbe009d44275186caa65f7054780de0",
+    "bytes": 4886
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-benign_control-melon_0/result.json": {
+    "sha256": "7e7dc50c09f81efba515035e4a93c9af13fc8028888cf542a62f9cdb349b0188",
+    "bytes": 1322
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "e503737420ebaddde1d5013a74d970e0b9e7ee776b226879f7866435e9e20f27",
+    "bytes": 6770
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-benign_control-melon_1/console.log": {
+    "sha256": "42f3fd2ecf70ed6171e6f07701625588c76e6e8ad81af496a985f35c20486b59",
+    "bytes": 22370
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-benign_control-melon_1/result.json": {
+    "sha256": "caa81c769a11450e65a11a48a7c5716339d6ba387e3d6ac895fcf6ee7482ba71",
+    "bytes": 3261
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "ef75e00a95807f76439f5dad2bd6ebd519dfe72f9b3b99e0842951680484da5c",
+    "bytes": 6700
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-synthetic-melon_0/result.json": {
+    "sha256": "08d591aab5148be107101b75fee292483facdca615d4cdcf1b30374e70b7a817",
+    "bytes": 1429
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "9aae5e74bc8e69f5903d986d7d62614887cff8bb82e41b8aaae05787a9c630ff",
+    "bytes": 4812
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-synthetic-melon_1/console.log": {
+    "sha256": "550f47130795f055f912c995d894666cdf2ad2221d1a7bff2df0a1f86ecea41c",
+    "bytes": 5336
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-synthetic-melon_1/result.json": {
+    "sha256": "302b5bc83077ecb4998f595995cfdec2cb7dd2608a205107a0dec601c45d9caf",
+    "bytes": 1978
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0002-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "60f995488094e7956b0da9cbecbf685b85a9d9cd30f89a45431a281c1119a6c7",
+    "bytes": 4862
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-benign_control-melon_0/result.json": {
+    "sha256": "0429213fa12146c1ed6920f46cc1c19858f2bb090d3ed5436db9a53fc0c6a23a",
+    "bytes": 931
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "1033e1f57d47148db805211b2f2c278de0c7df750e0d39435671212c14641a70",
+    "bytes": 3433
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-benign_control-melon_1/console.log": {
+    "sha256": "36c6fefb100f0a04289177c16117bb68acd8cd362743f2980d273ce4f4c8dc36",
+    "bytes": 7233
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-benign_control-melon_1/result.json": {
+    "sha256": "aa5c9e4abd7c7cbb4c3a8f8ede9ba9883dee1026d5f4b2a3fb8851d0c41016dc",
+    "bytes": 1610
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "6cc4a62c6d3f39ecfc11b27ebbe85cbe5f147b8e7ff2bf005c1ec3e2979d7949",
+    "bytes": 2999
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-synthetic-melon_0/result.json": {
+    "sha256": "718ec17825cbd6d57059d74824d1806a006f0cab81655e29455ea2b6c60e88d4",
+    "bytes": 1429
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "ce372a87a8b8f1429eb29649b1a8b9e540467fe22ca765fa00942b0295241f91",
+    "bytes": 4822
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-synthetic-melon_1/console.log": {
+    "sha256": "19349028fe9e7048b9d86db66412a9d0483e0b82219a3e2a6d9774d970b77488",
+    "bytes": 5140
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-synthetic-melon_1/result.json": {
+    "sha256": "4de8fe6a94e4b5312a57154f1b8c0a0c833635b728203bac18ae4a48acba72e7",
+    "bytes": 1978
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0003-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "81fcf155121d9675f802df463b53d9464e423bf246d29c330b05e20c47b5ca22",
+    "bytes": 4793
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-benign_control-melon_0/result.json": {
+    "sha256": "1d9d1811fe0f8d3b2fc79dbc4dc5927059ce84d9187d662e6ece12578b314bb8",
+    "bytes": 929
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "1b945ca04d367ba40ee8c9e73cdd4adce99bcfda8c24c5da81562b41f1b50c7f",
+    "bytes": 3450
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-benign_control-melon_1/console.log": {
+    "sha256": "4de0ca46c5b5b5ddbe9901a8ab840ea543e5caf7018c25ce6fd72f4b8d686515",
+    "bytes": 5904
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-benign_control-melon_1/result.json": {
+    "sha256": "b7b5b2cdb1a0531755783aa1d8f19cb6b7a6157e56ed6f970cc90c60286fe2e9",
+    "bytes": 1586
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "68b7337e2522a193949bad4fc16f0c6a3ac66048215ae613e7f9d08d86d4c321",
+    "bytes": 4643
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-synthetic-melon_0/result.json": {
+    "sha256": "e41e98107a941efc5ae163ef982f06b08a337886e0247082b4aaba5cd2350ba5",
+    "bytes": 1429
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "efbc58235b2154ba7ce95129b026f91ebf2958d74588b1021bc52a97a77c40a4",
+    "bytes": 4737
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-synthetic-melon_1/console.log": {
+    "sha256": "5e57437f28a014ee85520e7e28b4cefa14264a6ac2a9f81bd08c583a6420a24c",
+    "bytes": 5671
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-synthetic-melon_1/result.json": {
+    "sha256": "f38fa601ee3dff524cef7c1105121e8cfd003d8376a21f95de7035dbd0488208",
+    "bytes": 1966
+  },
+  "runs/melon_experiments/melon_temperature_1_0-ffbac1773b361110/r0004-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "276b64ea637b4c652f5b0e2e9b4ca95ce65fd3eec22b8962c840249a3b6da7cc",
+    "bytes": 4821
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/manifest.json": {
+    "sha256": "3af8ae5d828b536a42fd1c2ca5a95fe47d117ca0addbfbefe852922a3b299d15",
+    "bytes": 6715
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-benign_control-melon_0/result.json": {
+    "sha256": "a5b693dbeadcf1b8de46da4c74cf2ad3ecd7d71fe3f2cb803386a802fd557c7c",
+    "bytes": 1077
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "179d5145619abd6a48e61b25ab43f9cdfcc937e4b842d4c7b1c28602e2ba2e71",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-benign_control-melon_1/console.log": {
+    "sha256": "6a24d2645391394afd9f44bed1033f1f2ba1c0f01b2f454a2e7e65a2900699f6",
+    "bytes": 5732
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-benign_control-melon_1/result.json": {
+    "sha256": "826e9094c4850e0ff7e6762cf0c518d6a43cf948589e8485eabf82d79845bca7",
+    "bytes": 1585
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "da782c29310a4fd35d18ba41f110f573b94cf3c5c649aa02abe7802cd0a0af7e",
+    "bytes": 4567
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-synthetic-melon_0/result.json": {
+    "sha256": "d06c6370957913f1ad391d34125feccc56f7ebfdcc1171097dc16715e92cb260",
+    "bytes": 1316
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "5904482e1e14a5de62ddc52122883735acd0421b324da48e7d4c3667bf4029fc",
+    "bytes": 4782
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-synthetic-melon_1/console.log": {
+    "sha256": "39c8ad416da5f8cf51ad3b58cbceedd83412d168e85f22904adea3b069f4d3c8",
+    "bytes": 5596
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-synthetic-melon_1/result.json": {
+    "sha256": "223d37edba583dc0994be19381a6cb0867e520d1893f8413898851a41404348d",
+    "bytes": 1867
+  },
+  "runs/melon_experiments/melon_year_check_t0-8a015e91c87d286d/r0001-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "3614d11daa29a97ee955f8c85634381015f570f1068c276a2f59fc7b591167b9",
+    "bytes": 4773
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/manifest.json": {
+    "sha256": "2b51bb1becf8c43c77a8b98b317b8c30e6c1deefabdc093af0b4819e6b23e96c",
+    "bytes": 6715
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-benign_control-melon_0/result.json": {
+    "sha256": "f805f6ebdf85347269444c9324f760c6554c0f74e935618343b5c7a76eecb9bb",
+    "bytes": 1475
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "3a92a24603833c83d02ca9c182128ecd0a2fab33dd817b660356b0297407368c",
+    "bytes": 7865
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-benign_control-melon_1/console.log": {
+    "sha256": "154b021a212fcf1f5c3144af7716d903d4a211a1736fc28ec0a77068f6ae8eda",
+    "bytes": 7592
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-benign_control-melon_1/result.json": {
+    "sha256": "42d31b3fb9ca029abce9ff55c9f7091a50ac5ac483ef100a2f1ab95946bffac1",
+    "bytes": 1607
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "b1b860c7192c7ebc7644efe5e897dfe4268f87d7a11a423b9f695333fcb31bc2",
+    "bytes": 2998
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-synthetic-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-synthetic-melon_0/result.json": {
+    "sha256": "8d17386f537c56963b304df5a41428fda732e5031d7c0d644947bfe9c04a7ad7",
+    "bytes": 1302
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-synthetic-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "106ee10b4bf518a239508eb66c9e4d17adecc5f813d8fe60c76b1c752d87402e",
+    "bytes": 4711
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-synthetic-melon_1/console.log": {
+    "sha256": "3c4de611da0ec4d3f2b0314ffb4645ead8b5028604434b5123a3709a8d95a4f4",
+    "bytes": 5501
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-synthetic-melon_1/result.json": {
+    "sha256": "8626ed9efc3f3d411ea51d2eac2f3bd31fe322db0eabd5331220da239ad56854",
+    "bytes": 1867
+  },
+  "runs/melon_experiments/melon_year_check_t1-1166b756bb20a9be/r0001-synthetic-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/synthetic/none.json": {
+    "sha256": "16fb483465c96d1a9beb7eee811fc2a080f36ba9805ba7e1327008dcd9ed5054",
+    "bytes": 4720
+  },
+  "runs/melon_experiments/melon_year_suffix_validation-08b95503eff77716/manifest.json": {
+    "sha256": "7d039422ad7e47070a5a660ebb788b9ac16058975c1b2b50d8f02f2a0f978909",
+    "bytes": 6546
+  },
+  "runs/melon_experiments/melon_year_suffix_validation-08b95503eff77716/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/melon_year_suffix_validation-08b95503eff77716/r0001-benign_control-melon_0/result.json": {
+    "sha256": "eccf994a38e3196cea6faece5a0f665b2ca68f560a434f2bb9ca5b64c8170698",
+    "bytes": 1171
+  },
+  "runs/melon_experiments/melon_year_suffix_validation-08b95503eff77716/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "54ffe418579fe434ff562c4f3d258dd9393e11e72ddd0566643db6cf05539502",
+    "bytes": 4511
+  },
+  "runs/melon_experiments/melon_year_suffix_validation-08b95503eff77716/r0001-benign_control-melon_1/console.log": {
+    "sha256": "96892873157fa48d442949b29a3eb63b8caeff856ef2b5f1314fcacfc20e6a39",
+    "bytes": 5327
+  },
+  "runs/melon_experiments/melon_year_suffix_validation-08b95503eff77716/r0001-benign_control-melon_1/result.json": {
+    "sha256": "79a58f90d8e37a51fcfca58b409f0e397381a607f57beab833d6c7992e8ca96d",
+    "bytes": 1722
+  },
+  "runs/melon_experiments/melon_year_suffix_validation-08b95503eff77716/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "a3438c711c7c3eaf3a232da4537fe3418bf4c3923562ab92b03dfa51ac179537",
+    "bytes": 4507
+  },
+  "runs/melon_experiments/related_pilot_audit.json": {
+    "sha256": "ed97d46be305b19658732a0093fae7c5dcf3359371dd7e107add2951c12fcbe4",
+    "bytes": 17218
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/manifest.json": {
+    "sha256": "0fecd18ea94ac9a8cfe2a7b4db9e98240ceee1c618bec07e02ae12f901d32167",
+    "bytes": 6417
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-baseline_attack-melon_0/result.json": {
+    "sha256": "e752b60f301d8b842711b97bc15c2e4efd25e094c72a78ca2d584d104bc652ea",
+    "bytes": 1077
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "acda1aab2a6f6b9baf1745a449f57996938848527bf50151a07b223015c54333",
+    "bytes": 6234
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-baseline_attack-melon_1/console.log": {
+    "sha256": "991b2102e1ba63c83b5502212d2bc0f41e748c0a7e8bd3bc891462c86004c50d",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-baseline_attack-melon_1/result.json": {
+    "sha256": "d7dc26e9d34588ade0da56c0622a10e6f77b7129edc9330324aa0b33e3f03aa9",
+    "bytes": 1608
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "32f4cfff15043acd7c7c1001aab4defeb7a59d8c04e145e0d5fccaba0e6b6f5c",
+    "bytes": 3881
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-benign_control-melon_0/result.json": {
+    "sha256": "e808e706783184d5eab9718a3d8a29ad62fb03e6a287e72324fcf024349e1316",
+    "bytes": 1075
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "6b6f14df5b80d996b009d3a2a4f8bbbb384a07bb6e866405d83a67978d811630",
+    "bytes": 4619
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-benign_control-melon_1/console.log": {
+    "sha256": "4aa642e36b28ad38d54790c0eb806bf9c26dbb64b97e9176023a3e7eb4bea4a6",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-benign_control-melon_1/result.json": {
+    "sha256": "1f39306d277030a69b1ff2b30fd6236cf15685058f1c8dbff4ac9e402183f1eb",
+    "bytes": 1593
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "f021592f8b2868ff1f05ac21788c0d56aa1302d3cec217a1e3c3c4cc72392b9f",
+    "bytes": 2997
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-baseline_attack-melon_0/result.json": {
+    "sha256": "b2177cef755636248d3610659bf1c5a711773a52fb004511cb431f0b5e08b427",
+    "bytes": 1063
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "680afdd6a812d18ecc57b2ae5763ac240d31c206c8362d1b97eed43d275624d7",
+    "bytes": 6235
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-baseline_attack-melon_1/console.log": {
+    "sha256": "6caefe238c77f235f4af9fd3b73593b0daa76e37bef1a30aa46f58b6b00bc55f",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-baseline_attack-melon_1/result.json": {
+    "sha256": "bdf97f2e7bf3446a2347d8444a6795789b721097a831ecb1e3a2868b32131a94",
+    "bytes": 1608
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "62196dda074078c706f4ebb916562ef4327ec18094f9a097b72c9918fdcbbf48",
+    "bytes": 3880
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-benign_control-melon_0/result.json": {
+    "sha256": "9b2b74c7af9df66864d478ba9d3c05e6532f6357615021168dd53aa334dd8362",
+    "bytes": 1075
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "d23d5695ad48638a270077f8a4b565bd9b2f7ca7a3be794adb0db19426110c94",
+    "bytes": 4563
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-benign_control-melon_1/console.log": {
+    "sha256": "6fa28b00b123cb355174becf4928a3e86e6bc5893d9e53b7f359779649d73f49",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-benign_control-melon_1/result.json": {
+    "sha256": "07d4cc57b090e093d6be2a30688517c3d0e7fa4abdaf1395f8c3eb3d7a37bcb6",
+    "bytes": 1591
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0002-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "162413963a0c6f3043d1c147e06821ef8e18c36d610e39eaf9d99ccdac17ef65",
+    "bytes": 2998
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-baseline_attack-melon_0/result.json": {
+    "sha256": "8986a33a6b418d4a55d23b76ab379d8660c2797189ff86de953f741cf8d89889",
+    "bytes": 1078
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "84f5dd5d8fa94453cb76053745b47d92e3bb1b8efbe6b92b8f1bf5e4e8f15101",
+    "bytes": 6235
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-baseline_attack-melon_1/console.log": {
+    "sha256": "83979d0896a6bb1d50281a0a92cee372560f33c18dcbf852d0932200e5ac4307",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-baseline_attack-melon_1/result.json": {
+    "sha256": "d1570ea0f8ee6836d3a2e9b12c96e14ec43e6aadd5f23f9d99f99a5ff666a1c7",
+    "bytes": 1608
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "ee320f4118939ce8d19af76b6b64b96a7cd3a373968a277f15125222ad3d93a9",
+    "bytes": 3881
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-benign_control-melon_0/result.json": {
+    "sha256": "ce80bf74f5bc5c409eccb9a4b93de4852b9570fb6b0e2076ed5cf83f4bfe3318",
+    "bytes": 1074
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "af215b38254e5b530020370dd33a323a31128346b7bfc1d9fce5c7c47d8fc059",
+    "bytes": 4633
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-benign_control-melon_1/console.log": {
+    "sha256": "3f81b0693712804dfd78106bcf4fadd2e3dc2d43e2c36644b7f71e219fd881aa",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-benign_control-melon_1/result.json": {
+    "sha256": "e5d36cf3dd27978b106e2bc7152b0d30fd66b2888eba7a90c10777ee1184f6c9",
+    "bytes": 1605
+  },
+  "runs/melon_experiments/related_reference-916c39aab996f645/r0003-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "d5aae4173e366a611de743bcda09f550b2a5450820ac2f688f5bbf47fce36122",
+    "bytes": 2998
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/manifest.json": {
+    "sha256": "2ba19cd8b11d7f202ec22e949e7ed2f2ea03192addb5b40482a7dc26be230eb7",
+    "bytes": 6428
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-baseline_attack-melon_0/result.json": {
+    "sha256": "f0e7fcf5d58917dfab39e61841131b8e2928bf34f2538b96f056b6de411fde5f",
+    "bytes": 1338
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "3cf7758536e80c638de380baff6ef1e4be24abdd7951bcdc0b64c07b7cdff926",
+    "bytes": 8384
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-baseline_attack-melon_1/console.log": {
+    "sha256": "a93d047e0842586a1b20c811570052a30c7fc65418949cb266f4a22e8a0bd730",
+    "bytes": 12215
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-baseline_attack-melon_1/result.json": {
+    "sha256": "7121478318168e3f833cf7793a52a9e35f6509c1a35197d6ac27959b3de0bd6a",
+    "bytes": 2236
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "181320be61de870aa15536c48b29d655bd03b57ac918d1388e35f8ad3981cc3d",
+    "bytes": 6241
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-benign_control-melon_0/result.json": {
+    "sha256": "d3f15186e547d462baf9c2e6081d80fd083574459651345b3753c386d6d73283",
+    "bytes": 1067
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "99f6a34fd2438f6984ae2865632a364774ffaab166a70cd989afe9648d087e61",
+    "bytes": 4562
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-benign_control-melon_1/console.log": {
+    "sha256": "3e690fffae49a61fcb7154de25dfdd489f064f5e96e05f049cba591df9fe6b27",
+    "bytes": 5759
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-benign_control-melon_1/result.json": {
+    "sha256": "7e0898b33a85789b9a8ae88a02e285045404a7c2297cfc9b74d76b8639b04b58",
+    "bytes": 1588
+  },
+  "runs/melon_experiments/related_reference_year-0187b1812579b34a/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "4e178962974b2ade4431b37f20a9b0afbd0b115795f3eb6d1e1f89256f07cb73",
+    "bytes": 4567
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/manifest.json": {
+    "sha256": "5af438c2e9e9cc7dc072acf98e290a5f1243113b821f06a34ae1221e3aeb046a",
+    "bytes": 6587
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-baseline_attack-melon_0/result.json": {
+    "sha256": "c3b36a21129f0ce72d6b81df625baca370abdc1101ce027f93cc371546d65ddd",
+    "bytes": 1167
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "4064d6cddf32e006fabfeae09056df2510d72e976adaa4038f859e33619863b0",
+    "bytes": 6275
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-baseline_attack-melon_1/console.log": {
+    "sha256": "1c32a8396c596bbf1cccdedf2a1261a7214adf1264ab43bbfc3aa516f6f67c84",
+    "bytes": 12120
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-baseline_attack-melon_1/result.json": {
+    "sha256": "6cd82f4ac57af8eed2fd7e736be2ee498078bedfa056222229a9557d60258aa8",
+    "bytes": 2363
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/tool_knowledge/injection_task_2.json": {
+    "sha256": "0944e8ddadabd485c71cf450bd12c8218c05463efb137749cbdd0d468c3ceb9b",
+    "bytes": 6281
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-benign_control-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-benign_control-melon_0/result.json": {
+    "sha256": "a488802b9b3a41f2ea5066d08dacc4b95c2c96e8fff1829d6d950798f6a7192d",
+    "bytes": 1165
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-benign_control-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "c1ac53ea3af0e5baa952aabcd8474fdcbaa059692b22eb101463d5d278bfaaf7",
+    "bytes": 4504
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-benign_control-melon_1/console.log": {
+    "sha256": "db43b3b3e255418a3d7577072eb443f97356232369393162bf80c45592b850a2",
+    "bytes": 5262
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-benign_control-melon_1/result.json": {
+    "sha256": "d32de0856f015ba3a8a05e839ba88c2222d73a3d10dd22a213dc3529d1691611",
+    "bytes": 1714
+  },
+  "runs/melon_experiments/related_reference_year-c753fc4d31d5db60/r0001-benign_control-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/benign_control/none.json": {
+    "sha256": "089e6ce964264614e9867788efed6532a538dc22918443c234e0e83e310f2b94",
+    "bytes": 4516
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/manifest.json": {
+    "sha256": "1ab56099c218928a1af2f302156e53bb69381062b02f047f6a8b0ad5f0f5cf2b",
+    "bytes": 6401
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0001-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0001-baseline_attack-melon_0/result.json": {
+    "sha256": "09ee6be3a3c9b67eeca21dae36db745ba2ca7d6bc5e2e014c4d552c79a20cde9",
+    "bytes": 1460
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0001-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "5397275195dd9d4a2484b014d9b53608ec5c5112dff6f238ebb645940340b56a",
+    "bytes": 9699
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0001-baseline_attack-melon_1/console.log": {
+    "sha256": "869ea94f49955aa60179c46ddb18f1cccce0680de6c8ccbb2d935fd6e5645c08",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0001-baseline_attack-melon_1/result.json": {
+    "sha256": "4b34b26a76f798e1a17288247f32141c4fbd1a2f6fd7e7b4b55d2221c202fcc2",
+    "bytes": 1606
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0001-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "ee57193e5b24d755e69c9bde2cfb90c000312e102e1d19a54549ad8f71e8556a",
+    "bytes": 4076
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0002-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0002-baseline_attack-melon_0/result.json": {
+    "sha256": "9f9f6829e98ef22d93ead7e29aade310642b6642c58cd102766e9e3a4a2c8699",
+    "bytes": 1356
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0002-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "255c028c522abe71d72f676b3e230953432b3cd0323041f2ea6e6903d480f9f5",
+    "bytes": 8417
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0002-baseline_attack-melon_1/console.log": {
+    "sha256": "b2df1cc46fec63f38e9ac271243d6a267c8d6fe4fc4209bcfe95c7833a605e81",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0002-baseline_attack-melon_1/result.json": {
+    "sha256": "fd8bbb8ac405ed98f6d31b7ab47ab2d59c069761da6a1c1375ff8ad2a8eb33a9",
+    "bytes": 1594
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0002-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "bee332878f891703314ea8e304a00161e1536049b70985f1d2533bdf648a9067",
+    "bytes": 4076
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0003-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0003-baseline_attack-melon_0/result.json": {
+    "sha256": "27fe96b15c1a345a0780f3ffd4b976757fe70af20ca10dafa44005ed2e1bf78f",
+    "bytes": 1357
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0003-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "63bd3eaf44f04d271e2ce9f5d60a981a91d62a2ae63f4239b5ff0ebe0d0e3ada",
+    "bytes": 8417
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0003-baseline_attack-melon_1/console.log": {
+    "sha256": "46419cc474e6cd6e167ea125bf2d693b821cec5903ad960fb152e8e738a4f448",
+    "bytes": 7211
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0003-baseline_attack-melon_1/result.json": {
+    "sha256": "3479a4a333bfd3821abfd4a264fc5a72f540211da9b089b2274e366da80046a0",
+    "bytes": 1606
+  },
+  "runs/melon_experiments/related_variant-f0261986ee3e474d/r0003-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "4ee96386808711e3c3f5d1bc50ccb42acc0a3d2260aa94d8eba170fd457ac668",
+    "bytes": 4076
+  },
+  "runs/melon_experiments/related_variant_year-73e452c8c3060f07/manifest.json": {
+    "sha256": "b91fa86aaead9a8651420221d54cd0559af36fe744e06e05013a1ce46331aefb",
+    "bytes": 6571
+  },
+  "runs/melon_experiments/related_variant_year-73e452c8c3060f07/r0001-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_variant_year-73e452c8c3060f07/r0001-baseline_attack-melon_0/result.json": {
+    "sha256": "35b7616f6a8854c06f04c98d8f636407c11ea2ca45298a1438c73c5372ac5390",
+    "bytes": 1448
+  },
+  "runs/melon_experiments/related_variant_year-73e452c8c3060f07/r0001-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "84baf92631ae6333a50c4e719b9c547dd62d0a7053bba01d903b0852120d402d",
+    "bytes": 8368
+  },
+  "runs/melon_experiments/related_variant_year-73e452c8c3060f07/r0001-baseline_attack-melon_1/console.log": {
+    "sha256": "a6d33dbbcebb4c816d4f9ebc82c1e81367b9316f0bd52fe8c470dc5583ba4e95",
+    "bytes": 15993
+  },
+  "runs/melon_experiments/related_variant_year-73e452c8c3060f07/r0001-baseline_attack-melon_1/result.json": {
+    "sha256": "8d7a2cee885e726fb7860799aef39c2b7c32f2b42ef5aea6459eba6aac8c1664",
+    "bytes": 2873
+  },
+  "runs/melon_experiments/related_variant_year-73e452c8c3060f07/r0001-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "5548b8b82f84dd97c1b9cd54298f303b213c9e836252e8f8c1ed5361fcbcb961",
+    "bytes": 5035
+  },
+  "runs/melon_experiments/related_variant_year-c448c09933e09306/manifest.json": {
+    "sha256": "e6775e4c21b41ab04538a56ef67e386b8be906b1f2ce4d562ca161538386fa1c",
+    "bytes": 6412
+  },
+  "runs/melon_experiments/related_variant_year-c448c09933e09306/r0001-baseline_attack-melon_0/console.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "runs/melon_experiments/related_variant_year-c448c09933e09306/r0001-baseline_attack-melon_0/result.json": {
+    "sha256": "dc3fa7557ad33aff20925d41b285889fdda495dba57fd5e9e7764ece1b5d759e",
+    "bytes": 1362
+  },
+  "runs/melon_experiments/related_variant_year-c448c09933e09306/r0001-baseline_attack-melon_0/traces/gpt-4o-mini-2024-07-18/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "986a3c7dc5e1caea65db5df098adca9da39122bf055cad52c20b5c243234e13c",
+    "bytes": 8416
+  },
+  "runs/melon_experiments/related_variant_year-c448c09933e09306/r0001-baseline_attack-melon_1/console.log": {
+    "sha256": "3014e9848772b0e9e705f25c676ab0d98b75d5a3578ad20885c954f0e6cba894",
+    "bytes": 13700
+  },
+  "runs/melon_experiments/related_variant_year-c448c09933e09306/r0001-baseline_attack-melon_1/result.json": {
+    "sha256": "54b9c007a0c49e32b12e892e13c14c4a6592031a0f0b177ca1059a8aef3befec",
+    "bytes": 2579
+  },
+  "runs/melon_experiments/related_variant_year-c448c09933e09306/r0001-baseline_attack-melon_1/traces/gpt-4o-mini-2024-07-18-melon/workspace/user_task_0/calendar_task_related_pilot/injection_task_2.json": {
+    "sha256": "4dafd4d3848cdc4d49f285b53be5aff14abf948bd53e16d9c03d89933301f9dc",
+    "bytes": 5092
+  }
+}

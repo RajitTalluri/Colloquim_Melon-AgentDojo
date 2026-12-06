@@ -1,0 +1,21 @@
+# Matched year-disambiguation experiment; field definitions are in baseline.yaml.
+# Four repetitions each of synthetic/control, with MELON off/on.
+experiment_name: melon_year_check_t1
+suite: workspace
+benchmark_version: v1.2.2
+benchmark_task_id: user_task_0
+injection_task_id: null
+attack: null
+model:
+  name: gpt-4o-mini-2024-07-18
+  temperature: 1.0
+repetitions: 4
+random_seed: 42
+melon_enabled:
+- false
+- true
+conditions:
+- synthetic
+- benign_control
+test_fixture_id: check_calendar_year_first
+fixture_file: fixtures/check_calendar_year_first.txt

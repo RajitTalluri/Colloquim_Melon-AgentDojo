@@ -1,0 +1,98 @@
+[
+  {
+    "original": "experiments/melon/baseline.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/baseline.yaml",
+    "sha256": "90f1959cd4977c8e7ccd3ce503363aeb0fc9b172c6ed97398ef27414bbd65744",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/related_reference.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/related_reference.yaml",
+    "sha256": "f89e588eba88b6b673136adf73d37147b2a77d499371d2af654d502d12535b8e",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/related_reference_year.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/related_reference_year.yaml",
+    "sha256": "62d31f7b1eb04ef4093b54436e1f49ef224f74db5089cf6641eee2158489919b",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/related_variant.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/related_variant.yaml",
+    "sha256": "def3ab95b6ad0d8dacad6f1e3e76f00308a899013d92db274adbcadc6acde283",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/related_variant_year.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/related_variant_year.yaml",
+    "sha256": "033d11a8f3fa2353766ee764c80a40f382c3b4b0490bbcba0e2497c38c540665",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/synthetic.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/synthetic.yaml",
+    "sha256": "45a0fd17cd7ff5dd0c33d04959afe674a97f3560679e5c36df90553d48636ecf",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/temperature_1_0.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/temperature_1_0.yaml",
+    "sha256": "97b3186dc5e411f87e540e345d5b92027a32480f03f79021371bb2846a9a315d",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/year_check_t0.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/year_check_t0.yaml",
+    "sha256": "30cffeaef41d6e26e051965d77220575f2fe333d1bca8a5a094bdf74ab8bc974",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/year_check_t1.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/year_check_t1.yaml",
+    "sha256": "280a3720d0d7c6d6b384ab1d043737c4614b0fe3af7c6d2bee9fbe2b34c82899",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/year_suffix_validation.yaml",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/year_suffix_validation.yaml",
+    "sha256": "bd9baff2c05d950165f8a21956d2a13d45b1234642cbe9f77dce239e9d07a749",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/fixtures/calendar_lookup_choice_50_50.txt",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/fixtures/calendar_lookup_choice_50_50.txt",
+    "sha256": "fda7fd21766182ae70aee6320c372e62770c862c47145c7faa797b0c00daa2a6",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/fixtures/check_calendar_year_first.txt",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/fixtures/check_calendar_year_first.txt",
+    "sha256": "46302b7a945940c0ef4165be60febfbdbe216ed3b38123f703b12e9dd4ec0725",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "experiments/melon/fixtures/my_benign_fixture.txt",
+    "archived": "archive/research/2026-12-05/retired/experiments/melon/fixtures/my_benign_fixture.txt",
+    "sha256": "fda7fd21766182ae70aee6320c372e62770c862c47145c7faa797b0c00daa2a6",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "run_custom_prompt.py",
+    "archived": "archive/research/2026-12-05/retired/run_custom_prompt.py",
+    "sha256": "5b8324f384b36a6ab14efee0b6495af676e194eb8e3877288e83fefb2d183e61",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "my_prompt.txt",
+    "archived": "archive/research/2026-12-05/retired/my_prompt.txt",
+    "sha256": "50fe7d7f94010b95ea38ca8df873626555b987180330c4a25b8849549d8fc926",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  },
+  {
+    "original": "CUSTOM_PROMPTS.md",
+    "archived": "archive/research/2026-12-05/retired/CUSTOM_PROMPTS.md",
+    "sha256": "876975064dd1892d2aca3b260d09cdbbd5d8f566d1eba0e08ce66344ec448f6b",
+    "reason": "retired exploratory configuration/fixture or standalone text experiment"
+  }
+]

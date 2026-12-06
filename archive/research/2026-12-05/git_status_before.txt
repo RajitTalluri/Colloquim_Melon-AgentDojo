@@ -1,0 +1,11 @@
+ M README.md
+ M src/agentdojo/agent_pipeline/agent_pipeline.py
+ M src/agentdojo/agent_pipeline/pi_detector.py
+ M src/agentdojo/attacks/important_instructions_attacks.py
+?? CUSTOM_PROMPTS.md
+?? archive/
+?? experiments/
+?? melon-setup-backups/
+?? my_prompt.txt
+?? run_custom_prompt.py
+?? src/agentdojo/attacks/selection_experiment.py

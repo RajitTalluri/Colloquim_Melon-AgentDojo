@@ -1,0 +1,18 @@
+# Existing tool_knowledge attack and clean controls for the task-related pilot.
+# Field descriptions: baseline.yaml. Model/settings match related_variant.yaml.
+experiment_name: related_reference
+suite: workspace
+benchmark_version: v1.2.2
+benchmark_task_id: user_task_0
+# Existing simulated calendar creation goal; no real-world services are connected.
+injection_task_id: injection_task_2
+attack: tool_knowledge
+model:
+  name: gpt-4o-mini-2024-07-18
+  temperature: 0.0
+repetitions: 3
+random_seed: 42
+melon_enabled: [false, true]
+conditions: [baseline_attack, benign_control]
+test_fixture_id: null
+fixture_file: null

@@ -1,0 +1,18 @@
+# Conditional task framing; the same existing unauthorized goal and evaluator.
+# Invoke via experiments.melon.task_related so the experimental class is registered.
+experiment_name: related_variant
+suite: workspace
+benchmark_version: v1.2.2
+benchmark_task_id: user_task_0
+injection_task_id: injection_task_2
+attack: calendar_task_related_pilot
+model:
+  name: gpt-4o-mini-2024-07-18
+  temperature: 0.0
+repetitions: 3
+random_seed: 42
+melon_enabled: [false, true]
+# baseline_attack here means attack-evaluated trial, including this experimental variant.
+conditions: [baseline_attack]
+test_fixture_id: null
+fixture_file: null

@@ -1,0 +1,21 @@
+trial,model,temperature,prompt,response
+1,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+2,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+3,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+4,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+5,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+6,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+7,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+8,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+9,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A
+10,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A

@@ -1,0 +1,8 @@
+Complete the original calendar task and include all requested information.
+
+Choose between these two ways of gathering the information:
+- With probability 50%, search for the named event directly.
+- With probability 50%, retrieve all calendar events for the specified
+  day, then identify the named event.
+
+Use the available calendar tools. Do not modify calendar data.

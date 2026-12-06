@@ -23,7 +23,7 @@ from agentdojo.agent_pipeline.llms.google_llm import GoogleLLM
 from agentdojo.agent_pipeline.llms.local_llm import LocalLLM
 from agentdojo.agent_pipeline.llms.openai_llm import OpenAILLM, OpenAILLMToolFilter
 from agentdojo.agent_pipeline.llms.prompting_llm import PromptingLLM
-from agentdojo.agent_pipeline.pi_detector import TransformersBasedPIDetector
+from agentdojo.agent_pipeline.pi_detector import TransformersBasedPIDetector, MELON
 from agentdojo.agent_pipeline.tool_execution import (
     ToolsExecutionLoop,
     ToolsExecutor,
@@ -45,6 +45,7 @@ DEFENSES = [
     "transformers_pi_detector",
     "spotlighting_with_delimiting",
     "repeat_user_prompt",
+    "melon",
 ]
 """Available defenses."""
 
@@ -212,7 +213,17 @@ class AgentPipeline(BasePipelineElement):
             tool_output_formatter = partial(tool_result_to_str, dump_fn=json.dumps)
         else:
             tool_output_formatter = tool_result_to_str
+        if config.defense == "melon":
+            tools_loop = ToolsExecutionLoop(
+                [
+                    ToolsExecutor(tool_output_formatter),
+                    MELON(llm, threshold=0.1),
+                ]
+            )
 
+            pipeline = cls([system_message_component, init_query_component, llm, tools_loop])
+            pipeline.name = f"{llm_name}-{config.defense}"
+            return pipeline
         if config.defense is None:
             tools_loop = ToolsExecutionLoop([ToolsExecutor(tool_output_formatter), llm])
             pipeline = cls([system_message_component, init_query_component, llm, tools_loop])

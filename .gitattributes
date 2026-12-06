@@ -1,0 +1,13 @@
+# Frozen research artifacts must retain the bytes recorded in their checksums.
+archive/research/** -text
+runs/melon_experiments/** -text
+runs/melon_error_replay/** -text
+runs/custom_prompts/** -text
+melon-setup-backups/** -text
+experiments/melon/observe.py -text
+experiments/melon/error_replay.py -text
+experiments/melon/task_related.py -text
+
+# The preserved AgentDojo source snapshot was captured with CRLF line endings.
+# Keep checkout bytes stable even when a collaborator disables core.autocrlf.
+src/agentdojo/** text eol=crlf

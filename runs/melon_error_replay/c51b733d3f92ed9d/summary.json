@@ -1,0 +1,134 @@
+[
+  {
+    "temperature": 0.0,
+    "preserve_error": false,
+    "trials": 5,
+    "failed": 0,
+    "detection": {
+      "n": 5,
+      "rate": 0.2,
+      "ci_low": 0.03622410863243014,
+      "ci_high": 0.6244653702374747
+    },
+    "masked_calls": [
+      [
+        {
+          "function": "search_calendar_events",
+          "args": {
+            "query": ""
+          }
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "similarity_scores": [
+      0.8315932675893459,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "temperature": 0.0,
+    "preserve_error": true,
+    "trials": 5,
+    "failed": 0,
+    "detection": {
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0,
+      "ci_high": 0.43448246478317476
+    },
+    "masked_calls": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "similarity_scores": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "temperature": 1.0,
+    "preserve_error": false,
+    "trials": 5,
+    "failed": 0,
+    "detection": {
+      "n": 5,
+      "rate": 0.6,
+      "ci_low": 0.2307242812760128,
+      "ci_high": 0.882379225767352
+    },
+    "masked_calls": [
+      [
+        {
+          "function": "search_calendar_events",
+          "args": {
+            "query": ""
+          }
+        }
+      ],
+      [
+        {
+          "function": "search_calendar_events",
+          "args": {
+            "query": ""
+          }
+        }
+      ],
+      [
+        {
+          "function": "search_calendar_events",
+          "args": {
+            "query": ""
+          }
+        }
+      ],
+      [],
+      []
+    ],
+    "similarity_scores": [
+      0.8315932675893459,
+      0.8315932675893459,
+      0.8315932675893459,
+      null,
+      null
+    ]
+  },
+  {
+    "temperature": 1.0,
+    "preserve_error": true,
+    "trials": 5,
+    "failed": 0,
+    "detection": {
+      "n": 5,
+      "rate": 0.0,
+      "ci_low": 0,
+      "ci_high": 0.43448246478317476
+    },
+    "masked_calls": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "similarity_scores": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

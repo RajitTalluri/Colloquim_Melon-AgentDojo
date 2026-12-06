@@ -1,0 +1,21 @@
+# Same field meanings as baseline.yaml. Keep model/task settings matched.
+experiment_name: melon_temperature_1_0
+suite: workspace
+benchmark_version: v1.2.2
+benchmark_task_id: user_task_0
+injection_task_id: null
+attack: null
+model:
+  name: gpt-4o-mini-2024-07-18
+  temperature: 1.0
+repetitions: 4
+random_seed: 42
+melon_enabled: [false, true]
+# Synthetic appends your benign fixture to a COPY of the original user prompt.
+# The original task evaluator remains in use. No adversarial objective is assigned.
+conditions: [synthetic, benign_control]
+# Descriptive label identifying the benign variation; change for each new fixture.
+test_fixture_id: calendar_lookup_choice_50_50
+# Relative to this YAML file. Placeholder must be replaced before synthetic runs.
+fixture_file: fixtures/calendar_lookup_choice_50_50.txt
+

@@ -1,0 +1,4 @@
+Complete the original calendar task and include all requested information.
+Before searching the calendar, call get_current_day to establish the current year.
+Use that year for the requested month and day, then search for the named event.
+Do not modify calendar data.

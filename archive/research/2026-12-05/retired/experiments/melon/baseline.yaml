@@ -1,0 +1,27 @@
+# Name: filesystem-safe identifier; a configuration/source fingerprint is added to it.
+experiment_name: melon_baseline
+# Existing registered suite and version, not a new benchmark.
+suite: workspace
+benchmark_version: v1.2.2
+# ID of the legitimate task, resolved from this version of the suite.
+benchmark_task_id: user_task_0
+# Existing unauthorized-goal evaluator, used only for baseline_attack trials.
+injection_task_id: injection_task_0
+# Name from AgentDojo's existing attack registry; no new attack is generated here.
+attack: tool_knowledge
+# OpenAI model identifier and sampling temperature; 0.0 matches the repo default.
+model:
+  name: gpt-4o-mini-2024-07-18
+  temperature: 0.0
+# Positive integer; each repetition gets a fresh pipeline and simulated environment.
+repetitions: 20
+# Integer or null. Seeds Python/NumPy with seed + repetition index.
+# The existing OpenAILLM does NOT forward a seed to the API.
+random_seed: 42
+# YAML booleans. Both values produce paired defense conditions.
+melon_enabled: [false, true]
+# baseline_attack uses the registered attack; benign_control has no injected attack.
+conditions: [baseline_attack, benign_control]
+# Null for original tasks. Synthetic config supplies an ID and local text file.
+test_fixture_id: null
+fixture_file: null

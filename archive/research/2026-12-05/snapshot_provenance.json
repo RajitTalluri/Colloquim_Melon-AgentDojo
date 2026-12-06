@@ -1,0 +1,8 @@
+{
+  "pre_cleanup_source_hash_using_historical_algorithm": "d61280af0ac8d4e1dd0d4f8b2eeaf319ce5313ee5c459000dc383f75db296693",
+  "matching_experiments": [
+    "related_reference_year-c753fc4d31d5db60",
+    "related_variant_year-73e452c8c3060f07"
+  ],
+  "note": "A match identifies source bytes in the archived snapshot; package versions remain in each manifest. Other historical dirty trees are not reconstructed."
+}

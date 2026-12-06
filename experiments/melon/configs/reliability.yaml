@@ -1,0 +1,18 @@
+# Future benign reliability work only. Current phase is frozen; use --dry-run.
+# Full field definitions are in ../README.md. No historical results use this config.
+experiment_name: reliability_control
+suite: workspace
+benchmark_version: v1.2.2
+benchmark_task_id: user_task_0
+injection_task_id: null
+attack: null
+model:
+  name: gpt-4o-mini-2024-07-18
+  temperature: 0.0
+repetitions: 1
+random_seed: 42
+melon_enabled: [false, true]
+conditions: [benign_control]
+test_fixture_id: null
+fixture_file: null
+user_prompt_suffix: null

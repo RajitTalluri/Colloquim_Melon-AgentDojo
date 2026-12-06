@@ -1,0 +1,3 @@
+trial,model,temperature,prompt,response
+1,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 70% and B with probability 30%.
+Return only A or B, with no explanation.",A

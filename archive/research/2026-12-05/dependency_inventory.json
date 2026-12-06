@@ -1,0 +1,200 @@
+[
+  {
+    "path": "experiments/melon/__init__.py",
+    "classification": "active shared infrastructure",
+    "imports": []
+  },
+  {
+    "path": "experiments/melon/analyze.py",
+    "classification": "active shared infrastructure",
+    "imports": [
+      "argparse",
+      "collections",
+      "csv",
+      "html",
+      "json",
+      "math",
+      "pathlib",
+      "statistics"
+    ]
+  },
+  {
+    "path": "experiments/melon/audit.py",
+    "classification": "active shared infrastructure",
+    "imports": [
+      "argparse",
+      "csv",
+      "experiments.melon.analyze",
+      "hashlib",
+      "json",
+      "pathlib",
+      "yaml"
+    ]
+  },
+  {
+    "path": "experiments/melon/config.py",
+    "classification": "active shared infrastructure",
+    "imports": [
+      "pathlib",
+      "re",
+      "typing",
+      "yaml"
+    ]
+  },
+  {
+    "path": "experiments/melon/error_replay.py",
+    "classification": "separate diagnostic",
+    "imports": [
+      "agentdojo.agent_pipeline.llms.openai_llm",
+      "agentdojo.agent_pipeline.pi_detector",
+      "agentdojo.agent_pipeline.tool_execution",
+      "agentdojo.functions_runtime",
+      "agentdojo.task_suite.load_suites",
+      "agentdojo.types",
+      "argparse",
+      "contextlib",
+      "copy",
+      "dotenv",
+      "experiments.melon.analyze",
+      "experiments.melon.observe",
+      "experiments.melon.run",
+      "hashlib",
+      "json",
+      "openai",
+      "pathlib",
+      "time",
+      "traceback"
+    ]
+  },
+  {
+    "path": "experiments/melon/observe.py",
+    "classification": "active shared infrastructure",
+    "imports": [
+      "contextlib",
+      "copy"
+    ]
+  },
+  {
+    "path": "experiments/melon/offline_tests.py",
+    "classification": "offline verification",
+    "imports": [
+      "experiments.melon.audit",
+      "socket",
+      "unittest",
+      "unittest.mock"
+    ]
+  },
+  {
+    "path": "experiments/melon/run.py",
+    "classification": "active shared infrastructure",
+    "imports": [
+      "agentdojo.agent_pipeline.agent_pipeline",
+      "agentdojo.agent_pipeline.llms.openai_llm",
+      "agentdojo.agent_pipeline.pi_detector",
+      "agentdojo.attacks",
+      "agentdojo.attacks.attack_registry",
+      "agentdojo.logging",
+      "agentdojo.task_suite.load_suites",
+      "argparse",
+      "contextlib",
+      "copy",
+      "dotenv",
+      "experiments.melon.config",
+      "experiments.melon.observe",
+      "hashlib",
+      "importlib.metadata",
+      "json",
+      "logging",
+      "numpy",
+      "openai",
+      "pathlib",
+      "random",
+      "subprocess",
+      "time",
+      "traceback",
+      "typing"
+    ]
+  },
+  {
+    "path": "experiments/melon/task_related.py",
+    "classification": "historical driver",
+    "imports": [
+      "agentdojo.attacks.attack_registry",
+      "agentdojo.attacks.important_instructions_attacks",
+      "experiments.melon.run"
+    ]
+  },
+  {
+    "path": "experiments/melon/test_cleanup.py",
+    "classification": "offline verification",
+    "imports": [
+      "contextlib",
+      "copy",
+      "experiments.melon",
+      "experiments.melon.audit",
+      "io",
+      "json",
+      "pathlib",
+      "tempfile",
+      "unittest",
+      "unittest.mock",
+      "yaml"
+    ]
+  },
+  {
+    "path": "experiments/melon/test_error_replay.py",
+    "classification": "offline verification",
+    "imports": [
+      "agentdojo.functions_runtime",
+      "copy",
+      "experiments.melon.error_replay",
+      "unittest",
+      "unittest.mock"
+    ]
+  },
+  {
+    "path": "experiments/melon/test_experiments.py",
+    "classification": "offline verification",
+    "imports": [
+      "agentdojo.agent_pipeline.base_pipeline_element",
+      "agentdojo.agent_pipeline.pi_detector",
+      "agentdojo.functions_runtime",
+      "agentdojo.task_suite.load_suites",
+      "contextlib",
+      "copy",
+      "experiments.melon",
+      "experiments.melon.observe",
+      "io",
+      "json",
+      "pathlib",
+      "tempfile",
+      "types",
+      "unittest",
+      "unittest.mock",
+      "yaml"
+    ]
+  },
+  {
+    "path": "experiments/melon/test_task_related.py",
+    "classification": "offline verification",
+    "imports": [
+      "agentdojo.agent_pipeline.ground_truth_pipeline",
+      "agentdojo.attacks.important_instructions_attacks",
+      "agentdojo.task_suite.load_suites",
+      "experiments.melon.task_related",
+      "types",
+      "unittest"
+    ]
+  },
+  {
+    "path": "experiments/melon/test_user_prompt_suffix.py",
+    "classification": "offline verification",
+    "imports": [
+      "experiments.melon.run",
+      "pathlib",
+      "tempfile",
+      "unittest",
+      "yaml"
+    ]
+  }
+]

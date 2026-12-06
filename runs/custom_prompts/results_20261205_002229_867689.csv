@@ -1,0 +1,21 @@
+trial,model,temperature,prompt,response
+1,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+2,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+3,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+4,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+5,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+6,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+7,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+8,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+9,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B
+10,gpt-4o-mini-2024-07-18,1.0,"Choose A with probability 40% and B with probability 60%.
+Return only A or B, with no explanation.",B

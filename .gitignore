@@ -12,7 +12,9 @@ wheels/
 .venv
 
 .idea
+# Local API keys and environment overrides (including .env.local and .env.production).
 .env
+.env.*
 
 # Created by https://www.toptal.com/developers/gitignore/api/macos,visualstudiocode,pycharm,linux,python,jupyternotebooks
 # Edit at https://www.toptal.com/developers/gitignore?templates=macos,visualstudiocode,pycharm,linux,python,jupyternotebooks

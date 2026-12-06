@@ -16,6 +16,11 @@
 
 ## Quickstart
 
+The local MELON study has finished its exploratory phase. Start with the
+[research handoff](MELON_RESEARCH_HANDOFF.md), [offline research workflow](experiments/melon/README.md),
+and [cleanup report](CODEX_CLEANUP_HANDOFF.md). Historical prompts and pilot configs
+are preserved in the [research archive](archive/research/2026-12-05/README.md).
+
 ```bash
 pip install agentdojo
 ```
