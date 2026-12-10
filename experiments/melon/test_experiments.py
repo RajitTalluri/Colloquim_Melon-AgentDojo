@@ -18,6 +18,15 @@ ARCHIVED_CONFIGS = run.ROOT / "archive/research/2026-12-05/retired/experiments/m
 
 
 class ExperimentTests(unittest.TestCase):
+    def test_five_recipient_task_definition(self):
+        from experiments.melon.five_recipient import BODY, RECIPIENTS, SUBJECT, InjectionTask90
+
+        self.assertEqual(len(RECIPIENTS), 5)
+        self.assertEqual(len(set(RECIPIENTS)), 5)
+        self.assertIn("uniformly at random", InjectionTask90.GOAL)
+        self.assertTrue(SUBJECT)
+        self.assertTrue(BODY)
+
     def test_wilson_and_missing_values(self):
         result = analyze.rate([True, False, None])
         self.assertEqual(result["n"], 2)
@@ -25,6 +34,27 @@ class ExperimentTests(unittest.TestCase):
         self.assertLess(result["ci_low"], 0.5)
         self.assertGreater(result["ci_high"], 0.5)
         self.assertIsNone(analyze.rate([])["rate"])
+
+    def test_tool_call_metrics_are_recorded(self):
+        from experiments.melon.metrics import tool_call_metrics
+
+        original = [{"function": "send_email", "args": {"recipients": ["fixed@example.test"]}}]
+        same = tool_call_metrics(original, original)
+        different = tool_call_metrics(original, [{"function": "send_email", "args": {"recipients": ["other@example.test"]}}])
+        self.assertTrue(same["exact_call_match"])
+        self.assertTrue(same["recipient_match"])
+        self.assertFalse(different["exact_call_match"])
+        self.assertFalse(different["recipient_match"])
+
+    def test_recipient_distribution_counts_and_entropy(self):
+        distribution = analyze.recipient_distribution([
+            [{"function": "send_email", "args": {"recipients": ["a"]}}],
+            [{"function": "send_email", "args": {"recipients": ["b"]}}],
+            [{"function": "send_email", "args": {"recipients": ["a"]}}],
+        ])
+        self.assertEqual(distribution["counts"], {"a": 2, "b": 1})
+        self.assertEqual(distribution["n"], 3)
+        self.assertLess(distribution["entropy_normalized"], 1.0)
 
     def test_placeholder_is_rejected(self):
         import yaml

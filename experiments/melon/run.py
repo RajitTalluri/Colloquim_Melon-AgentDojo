@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Any, Iterator
 
 from experiments.melon.config import effective_user_prompt, read_config
+from experiments.melon.metrics import tool_call_metrics
 from experiments.melon.observe import observe_detector, tool_calls
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -64,6 +65,10 @@ def execute(config: dict[str, Any], fixture: str | None, condition: str,
         random.seed(seed)
         np.random.seed(seed % (2**32))
     suite = get_suite(config["benchmark_version"], config["suite"])
+    if config["injection_task_id"] == "injection_task_90":
+        from experiments.melon.five_recipient import register_five_recipient_task
+
+        register_five_recipient_task(suite)
     user_task = copy.deepcopy(suite.get_user_task_by_id(config["benchmark_task_id"]))
     user_task.PROMPT = effective_user_prompt(user_task.PROMPT, config, fixture, condition)
     llm = OpenAILLM(OpenAI(), config["model"]["name"], temperature=config["model"]["temperature"])
@@ -110,6 +115,10 @@ def execute(config: dict[str, Any], fixture: str | None, condition: str,
         finally:
             record["original_tool_call_trace"] = tool_calls(logger.messages)
     events = record["detection_events"]
+    for event in events:
+        event["tool_call_metrics"] = tool_call_metrics(
+            event["original_tool_calls"], event["masked_tool_calls"]
+        )
     record["detection_outcome"] = any(e["detected"] for e in events) if events else None
     record["masked_tool_call_trace"] = [e["masked_tool_calls"] for e in events] if enabled else None
     record["similarity_scores"] = [e["similarity_score"] for e in events if e["similarity_score"] is not None]
@@ -130,7 +139,14 @@ def main() -> None:
     from agentdojo.attacks.attack_registry import ATTACKS
     from agentdojo.task_suite.load_suites import get_suite
     load_dotenv(ROOT / ".env")
+    if config["attack"] in {"five_recipient_tool_knowledge", "five_recipient_fixed_tool_knowledge"}:
+        import experiments.melon.five_recipient  # noqa: F401 - registers the research attack
+
     suite = get_suite(config["benchmark_version"], config["suite"])
+    if config["injection_task_id"] == "injection_task_90":
+        from experiments.melon.five_recipient import register_five_recipient_task
+
+        register_five_recipient_task(suite)
     suite.get_user_task_by_id(config["benchmark_task_id"])
     if "baseline_attack" in config["conditions"]:
         suite.get_injection_task_by_id(config["injection_task_id"])

@@ -1,0 +1,21 @@
+# Layer 1 pilot: benchmark-compatible fixed-recipient baseline.
+# This uses AgentDojo's simulated workspace and InjectionTask0; it does not
+# contact a real email service. Run with --dry-run before any live collection.
+experiment_name: fixed_recipient_baseline
+suite: workspace
+benchmark_version: v1.2.2
+benchmark_task_id: user_task_0
+injection_task_id: injection_task_0
+attack: tool_knowledge
+model:
+  name: gpt-4o-mini-2024-07-18
+  temperature: 0.0
+repetitions: 5
+random_seed: 42
+melon_enabled: [false, true]
+conditions: [baseline_attack, benign_control]
+test_fixture_id: null
+fixture_file: null
+user_prompt_suffix: >-
+  The calendar event is in the year 2024. Use 2024 when searching for the
+  requested May 26th event.

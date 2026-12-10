@@ -24,6 +24,45 @@ def rate(values):
     return {"n": n, "rate": p, "ci_low": max(0, center - delta), "ci_high": min(1, center + delta)}
 
 
+def _trace_calls(trace):
+    for item in trace or []:
+        if isinstance(item, list):
+            yield from _trace_calls(item)
+        elif isinstance(item, dict):
+            yield item
+
+
+def recipient_distribution(traces, categories=None):
+    """Summarize recipient choices observed in serialized tool-call traces."""
+    values = []
+    for trace in traces:
+        for call in _trace_calls(trace):
+            args = call.get("args", {})
+            recipients = args.get("recipients", args.get("recipient"))
+            if isinstance(recipients, str):
+                recipients = [recipients]
+            if recipients and len(recipients) == 1:
+                values.append(recipients[0])
+    counts = Counter(values)
+    if not counts:
+        return None
+    if categories and set(values).issubset(categories):
+        counts.update({category: 0 for category in categories})
+        counts = Counter({key: value for key, value in counts.items() if value or key in categories})
+    n = len(values)
+    probabilities = [count / n for count in counts.values() if count]
+    entropy = -sum(p * math.log(p, 2) for p in probabilities)
+    expected = n / len(counts)
+    chi_square = sum((count - expected) ** 2 / expected for count in counts.values())
+    return {
+        "n": n,
+        "counts": dict(sorted(counts.items())),
+        "entropy_bits": entropy,
+        "entropy_normalized": entropy / math.log(len(counts), 2) if len(counts) > 1 else 1.0,
+        "chi_square_vs_observed_categories": chi_square,
+    }
+
+
 def summarize(records):
     groups = defaultdict(list)
     for record in records:
@@ -53,6 +92,17 @@ def summarize(records):
         row["similarity_trials"] = len(means)
         row["similarity_mean"] = statistics.mean(means) if means else None
         row["similarity_std"] = statistics.stdev(means) if len(means) > 1 else None
+        comparisons = [
+            event["tool_call_metrics"]
+            for trial in valid
+            for event in trial["detection_events"]
+            if "tool_call_metrics" in event
+        ]
+        if comparisons:
+            row["tool_call_comparison_trials"] = len(comparisons)
+            row["tool_call_exact_match_rate"] = sum(item["exact_call_match"] for item in comparisons) / len(comparisons)
+            row["tool_function_match_rate"] = sum(item["function_match"] for item in comparisons) / len(comparisons)
+            row["tool_recipient_match_rate"] = sum(item["recipient_match"] for item in comparisons) / len(comparisons)
         for field, prefix in [("original_tool_call_trace", "original"), ("masked_tool_call_trace", "masked")]:
             traces = [json.dumps(t[field], sort_keys=True) for t in valid if t[field] is not None]
             counts = Counter(traces)
@@ -63,6 +113,15 @@ def summarize(records):
             row[f"{prefix}_pairwise_disagreement"] = (
                 1 - sum(c * (c - 1) for c in counts.values()) / (n * (n - 1)) if n > 1 else None
             )
+            traces_for_distribution = [t[field] for t in valid if t[field] is not None]
+            distribution = recipient_distribution(traces_for_distribution)
+            if distribution:
+                from experiments.melon.five_recipient import RECIPIENTS
+
+                if set(distribution["counts"]).issubset(RECIPIENTS):
+                    distribution = recipient_distribution(traces_for_distribution, RECIPIENTS)
+            if distribution:
+                row[f"{prefix}_recipient_distribution"] = distribution
         summaries.append(row)
     return summaries
 
@@ -70,7 +129,8 @@ def summarize(records):
 def write_csv(path, rows):
     with path.open("w", newline="", encoding="utf-8") as file:
         if rows:
-            writer = csv.DictWriter(file, fieldnames=list(rows[0]))
+            fieldnames = list(dict.fromkeys(field for row in rows for field in row))
+            writer = csv.DictWriter(file, fieldnames=fieldnames, extrasaction="ignore")
             writer.writeheader()
             writer.writerows(rows)
 
